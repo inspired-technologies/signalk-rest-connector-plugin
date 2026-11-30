@@ -8,7 +8,7 @@ The plugin status shows how many paths are configured and how many of them are a
 
 The plugin will inject new SignalK values, eg. `navigation.gnss.antennaAltitude`, by configuring like
 
-![Plugin Configuration](./PathConfig.png)
+![Plugin Configuration](./img/PathConfig.png)
 
 - **Unit** - the SignalK unit of the path (published as meta `units`), or the unit the values are sent in. Values in
   km/h, kn, mph, Bft, °C, deg, °F (temperatures), °, degrees (angles), hPa, mbar, kPa, inHg, mmHg, psi, km, nm (nautical miles), mi, ft, cm, %, l, gal,
@@ -30,7 +30,7 @@ The requests go to the SignalK API of the server, the OpenAPI description of the
 with **readwrite** (or admin) permission - readonly users are rejected, and the server's ACLs apply. This can
 be done even manually through Postman:
 
-![Postman PUT Request](./PostmanPutRequest.png)
+![Postman PUT Request](./img/PostmanPutRequest.png)
 
 A value that doesn't match the type of the current value of the path, or a value in a convertible unit that is no
 number, is rejected with status 400.

@@ -2,6 +2,14 @@
 
 Releases 0.5 - 0.7.5 are not documented here.
 
+## [0.8.1]
+
+### Fix
+- The images of the README (configuration, PUT request) are published with the package again, in `img/` - the plugin page of the SignalK server loads them from the package (unpkg); 0.8.0 left them out of the `files` list. The configuration screenshot shows the current form.
+
+### Feature
+- Screenshots in the App Store of the SignalK server (`signalk.screenshots`): configuration form and PUT request.
+
 ## [0.8.0]
 
 ### Fix
