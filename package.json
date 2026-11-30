@@ -33,7 +33,11 @@
   },
   "signalk": {
     "displayName": "REST Endpoint Provider",
-    "appIcon": "./img/logo.png"
+    "appIcon": "./img/logo.png",
+    "screenshots": [
+      "./img/PathConfig.png",
+      "./img/PostmanPutRequest.png"
+    ]
   },
   "dependencies": {
     "debug": "^4.4.3"
