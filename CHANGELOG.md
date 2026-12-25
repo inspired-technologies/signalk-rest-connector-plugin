@@ -2,6 +2,14 @@
 
 Releases 0.5 - 0.7.5 are not documented here.
 
+## [Unreleased]
+
+### Update
+- `package-lock.json` no longer in the repository - npm does not publish it, an install resolves the newest versions within the `package.json` ranges; the release installs and tests the same way.
+
+### Deploy
+- The release stops on a high security advisory in the dependencies (`npm audit`).
+
 ## [0.8.1]
 
 ### Fix
